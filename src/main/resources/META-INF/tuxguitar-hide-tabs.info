@@ -1,0 +1,3 @@
+plugin.name=Hide Tabs
+plugin.description=Adds a Score checkbox for each track. Hidden tracks can still play.
+plugin.version=1.0.3
